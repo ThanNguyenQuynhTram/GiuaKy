@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767291649313",
+    "project_id": "productmanager-213f1",
+    "storage_bucket": "productmanager-213f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767291649313:android:b0e59f8b1678dedba26260",
+        "android_client_info": {
+          "package_name": "com.example.productmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjoCUaUatc6TS6TfMpkw2DlIeBmbuSHH8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
